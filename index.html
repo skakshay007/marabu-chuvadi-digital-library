@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>மரபுச் சுவடி — Marabu Chuvadi · இந்து நாகரிக நூலகம்</title>
+  <meta name="description" content="மரபுச் சுவடி — இந்து நாகரிகம் குறித்த நூல்களின் டிஜிட்டல் நூலகம் மற்றும் ஆவணக் காப்பகம். A heritage digital library of books on Hindu Civilization in Tamil and English." />
+  <meta name="theme-color" content="#FBF7F0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%239E2A2B'/%3E%3Cpath d='M32 12c-6 8-6 18 0 28 6-10 6-20 0-28z M32 40c-8-3-13-9-14-17 7 2 11 8 14 17z M32 40c8-3 13-9 14-17-7 2-11 8-14 17z' fill='none' stroke='%23E8C877' stroke-width='2'/%3E%3Cpath d='M16 48h32' stroke='%23E8C877' stroke-width='2'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Tamil:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-frame">
+      <span class="preloader-emblem" data-svg="emblem"></span>
+      <span class="preloader-title">மரபுச் சுவடி</span>
+      <span class="preloader-sub">MARABU CHUVADI • இந்து நாகரிக நூலகம்</span>
+    </div>
+  </div>
+  <a class="skip-link" href="#library">நூலகத்திற்குச் செல்க</a>
+
+  <!-- ============ MAIN SITE ============ -->
+  <div id="site">
+    <header class="masthead" role="banner">
+      <div class="masthead-meta wrap">
+        <span id="mastheadDate" class="meta-label"></span>
+        <span class="meta-label masthead-meta-center" data-i18n="est">ஆவணக் காப்பகம் · நிறுவப்பட்டது 2024</span>
+        <span id="mastheadCount" class="meta-label"></span>
+      </div>
+      <div class="masthead-main wrap">
+        <a href="#top" class="masthead-brand" data-nav="top" aria-label="மரபுச் சுவடி — முகப்பு">
+          <span class="emblem" aria-hidden="true" data-svg="emblem"></span>
+          <span class="masthead-title">மரபுச் சுவடி</span>
+          <span class="masthead-sub">MARABU CHUVADI <span class="dot">•</span> இந்து நாகரிக நூலகம் &amp; ஆவணக் காப்பகம்</span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="mainnav" aria-label="Primary">
+      <div class="wrap mainnav-inner">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+          <span class="nav-toggle-bars" aria-hidden="true"></span><span data-i18n="menu">பட்டியல்</span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#library" data-nav="library"><span data-i18n="navLibrary">நூலகம்</span></a></li>
+          <li><a href="#eras" data-nav="eras"><span data-i18n="navEras">காலகட்டங்கள்</span></a></li>
+          <li><a href="#about" data-nav="about"><span data-i18n="navAbout">ஆசிரியர் பற்றி</span></a></li>
+          <li><a href="#studio" data-nav="studio" class="nav-studio"><span data-i18n="navStudio">புத்தகம் சேர்க்க</span></a></li>
+        </ul>
+        <div class="lang-toggle" role="group" aria-label="Interface language">
+          <button type="button" data-lang="ta" aria-pressed="true">தமிழ்</button>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero wrap" id="hero" aria-label="Featured volume"></section>
+
+      <div class="divider wrap" aria-hidden="true"><span data-svg="lotus"></span></div>
+
+      <!-- LIBRARY -->
+      <section class="library wrap" id="library" aria-labelledby="libraryHeading">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="libEyebrow">நூல் அடுக்கு · The Archive Shelf</p>
+          <h2 id="libraryHeading" class="section-title" data-i18n="libTitle">நூலகம்</h2>
+          <p class="section-lede" data-i18n="libLede">இந்து நாகரிகத்தின் வேர்களையும் விழுதுகளையும் தேடும் நூல்களின் தொகுப்பு.</p>
+        </header>
+
+        <div class="shelf-controls">
+          <div class="filter-tabs" role="tablist" id="filterTabs"></div>
+          <label class="search">
+            <span class="sr-only" data-i18n="searchLabel">தேடுக</span>
+            <span class="search-icon" aria-hidden="true" data-svg="search"></span>
+            <input type="search" id="searchInput" autocomplete="off" />
+            <button type="button" class="search-clear" id="searchClear" hidden aria-label="Clear search">×</button>
+          </label>
+        </div>
+        <p class="shelf-status" id="shelfStatus" aria-live="polite"></p>
+        <div class="book-grid" id="bookGrid"></div>
+      </section>
+
+      <div class="divider wrap" aria-hidden="true"><span data-svg="lotus"></span></div>
+
+      <!-- ERAS -->
+      <section class="eras wrap" id="eras" aria-labelledby="erasHeading">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="erasEyebrow">கருப்பொருள்கள் · Themes &amp; Eras</p>
+          <h2 id="erasHeading" class="section-title" data-i18n="erasTitle">காலகட்டங்கள்</h2>
+          <p class="section-lede" data-i18n="erasLede">சிந்துவெளி முதல் இன்றுவரை — ஐயாயிரம் ஆண்டுத் தொடர்ச்சியின் வரைபடம்.</p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="theme-grid" id="themeGrid"></div>
+      </section>
+
+      <div class="divider wrap" aria-hidden="true"><span data-svg="lotus"></span></div>
+
+      <!-- ABOUT -->
+      <section class="about wrap" id="about" aria-labelledby="aboutHeading"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <span class="footer-title">மரபுச் சுவடி</span>
+          <span class="meta-label">MARABU CHUVADI</span>
+        </div>
+        <p class="footer-verse">“யாதும் ஊரே யாவரும் கேளிர்”<span>— கணியன் பூங்குன்றனார், புறநானூறு 192</span></p>
+        <p class="meta-label footer-copy" id="footerCopy"></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ============ READER ============ -->
+  <div id="reader" class="reader" data-theme="parchment" hidden aria-label="Book reader">
+    <div class="reader-progress" aria-hidden="true"><span id="readerProgress"></span></div>
+    <header class="reader-bar">
+      <div class="rb-left">
+        <button type="button" class="rbtn rbtn-back" id="readerBack">
+          <span aria-hidden="true">←</span><span class="rb-label" data-i18n="backToLibrary">நூலகத்திற்குத் திரும்புக</span>
+        </button>
+        <button type="button" class="rbtn" id="tocToggle" aria-controls="readerDrawer" aria-expanded="false">
+          <span data-svg="toc" aria-hidden="true"></span><span class="rb-label" data-i18n="contents">பொருளடக்கம்</span>
+        </button>
+      </div>
+
+      <div class="rb-center">
+        <span class="rb-title" id="readerBookTitle"></span>
+        <label class="rb-select-wrap" id="chapterSelectWrap">
+          <span class="sr-only" data-i18n="chapter">அத்தியாயம்</span>
+          <select id="chapterSelect"></select>
+        </label>
+      </div>
+
+      <div class="rb-right">
+        <button type="button" class="rbtn rbtn-aa" id="customizerToggle" aria-expanded="false" aria-controls="readerControls" title="Reading settings">Aa</button>
+        <div class="reader-controls" id="readerControls">
+          <div class="rc-group" aria-label="Font size">
+            <span class="rc-label" data-i18n="fontSize">எழுத்தளவு</span>
+            <div class="rc-buttons">
+              <button type="button" class="rbtn" id="fontDown" aria-label="Decrease font size">A−</button>
+              <span class="rc-value" id="fontValue">19</span>
+              <button type="button" class="rbtn" id="fontUp" aria-label="Increase font size">A+</button>
+            </div>
+          </div>
+          <div class="rc-group" aria-label="Line spacing">
+            <span class="rc-label" data-i18n="lineSpacing">வரி இடைவெளி</span>
+            <div class="rc-buttons seg" id="spacingGroup">
+              <button type="button" class="rbtn" data-spacing="compact" data-i18n="compact">நெருக்கம்</button>
+              <button type="button" class="rbtn" data-spacing="comfortable" data-i18n="comfortable">இயல்பு</button>
+              <button type="button" class="rbtn" data-spacing="wide" data-i18n="wide">விரிவு</button>
+            </div>
+          </div>
+          <div class="rc-group" aria-label="Reading theme">
+            <span class="rc-label" data-i18n="theme">வண்ணம்</span>
+            <div class="rc-buttons seg" id="themeGroup">
+              <button type="button" class="rbtn swatch" data-theme-set="parchment"><i style="background:#FBF7F0"></i><span>ஓலைச்சுவடி</span></button>
+              <button type="button" class="rbtn swatch" data-theme-set="sandstone"><i style="background:#EFE6D5"></i><span>மணற்கல்</span></button>
+              <button type="button" class="rbtn swatch" data-theme-set="night"><i style="background:#161412"></i><span>கருங்கல் இரவு</span></button>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="rbtn rbtn-bookmark" id="bookmarkBtn" aria-pressed="false">
+          <span data-svg="bookmark" aria-hidden="true"></span><span class="rb-label" data-i18n="bookmark">அடையாளம்</span>
+        </button>
+      </div>
+    </header>
+
+    <aside class="reader-drawer" id="readerDrawer" aria-label="Table of contents" aria-hidden="true">
+      <div class="drawer-head">
+        <p class="eyebrow" data-i18n="contents">பொருளடக்கம்</p>
+        <button type="button" class="rbtn drawer-close" id="tocClose" aria-label="Close">×</button>
+      </div>
+      <div class="drawer-book" id="drawerBook"></div>
+      <ol class="toc-list" id="tocList"></ol>
+      <div class="drawer-bookmarks">
+        <p class="eyebrow" data-i18n="savedBookmarks">சேமித்த அடையாளங்கள்</p>
+        <ul id="bookmarkList" class="bookmark-list"></ul>
+      </div>
+    </aside>
+    <div class="drawer-scrim" id="drawerScrim" hidden></div>
+
+    <div class="reader-scroll" id="readerScroll">
+      <article class="reader-canvas" id="readerCanvas"></article>
+    </div>
+  </div>
+
+  <!-- ============ AUTHOR STUDIO ============ -->
+  <div id="studio" class="studio" hidden aria-label="Author Studio">
+    <header class="studio-bar">
+      <button type="button" class="btn btn-ghost btn-sm" id="studioClose"><span aria-hidden="true">←</span> <span data-i18n="backToLibrary">நூலகத்திற்குத் திரும்புக</span></button>
+      <div class="studio-title">
+        <span class="studio-title-ta">ஆசிரியர் அரங்கம்</span>
+        <span class="meta-label" data-i18n="studioSub">AUTHOR STUDIO · புத்தகம் பதிவேற்றம் &amp; நிர்வாகம்</span>
+      </div>
+      <span class="studio-bar-spacer"></span>
+    </header>
+    <div class="studio-body">
+      <nav class="studio-nav" aria-label="Studio sections">
+        <button type="button" data-studio-tab="books" class="active"><span data-svg="shelf" aria-hidden="true"></span><span data-i18n="tabBooks">நூல்கள் நிர்வாகம்</span></button>
+        <button type="button" data-studio-tab="editor"><span data-svg="quill" aria-hidden="true"></span><span data-i18n="tabNew">புதிய நூல்</span></button>
+        <button type="button" data-studio-tab="author"><span data-svg="portrait" aria-hidden="true"></span><span data-i18n="tabAuthor">ஆசிரியர் விவரம்</span></button>
+        <button type="button" data-studio-tab="backup"><span data-svg="archive" aria-hidden="true"></span><span data-i18n="tabBackup">காப்புப் பிரதி</span></button>
+      </nav>
+      <div class="studio-main" id="studioMain"></div>
+    </div>
+  </div>
+
+  <!-- ============ DIALOG & TOAST ============ -->
+  <div class="dialog-backdrop" id="dialog" hidden>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dialogTitle" aria-describedby="dialogBody">
+      <div class="dialog-ornament" data-svg="lotus" aria-hidden="true"></div>
+      <h3 id="dialogTitle"></h3>
+      <p id="dialogBody"></p>
+      <div class="dialog-actions" id="dialogActions"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data (seed + optional deployed library) -->
+  <script src="js/seed/book1-sindhu-kumari.js"></script>
+  <script src="js/seed/book2-karkalil-kaviyam.js"></script>
+  <script src="js/seed/book3-eternal-continuum.js"></script>
+  <script src="js/library-data.js"></script>
+
+  <!-- Application -->
+  <script src="js/util.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/markup.js"></script>
+  <script src="js/covers.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/reader.js"></script>
+  <script src="js/studio.js"></script>
+  <script>MC.boot();</script>
+</body>
+</html>
